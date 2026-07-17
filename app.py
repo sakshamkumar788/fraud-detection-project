@@ -32,7 +32,7 @@ if st.button("Test a Random Transaction"):
     if prediction == 1:
         st.error(f"⚠️ Model predicted: FRAUD ({probability:.2%} confidence)")
         st.write(f"**Transaction Amount:** ₹{row['Real_Amount'].values[0]:.2f}")
-        st.write("*(Amount and time are shown in scaled form; the other 28 features are anonymized transaction patterns the model also uses, but are not human-interpretable individually.)*")
+        st.write("*(The other 28 features used by the model are anonymized transaction patterns and are not human-interpretable individually.)*")
     else:
         st.success(f"✅ Model predicted: Normal ({1-probability:.2%} confidence)")
 
